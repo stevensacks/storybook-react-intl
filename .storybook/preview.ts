@@ -1,7 +1,9 @@
-import type {Preview} from '@storybook/react-vite';
+import {definePreview} from '@storybook/react-vite';
+import reactIntlAddon from '../src';
 import {reactIntl} from './reactIntl';
 
-const preview: Preview = {
+export default definePreview({
+    addons: [reactIntlAddon()],
     initialGlobals: {
         locale: 'en',
         locales: {
@@ -22,6 +24,4 @@ const preview: Preview = {
         },
         reactIntl,
     },
-};
-
-export default preview;
+});
