@@ -1,26 +1,18 @@
 # Storybook react-intl addon
 
+[![npm version](https://img.shields.io/npm/v/storybook-react-intl)](https://www.npmjs.com/package/storybook-react-intl) [![npm downloads](https://img.shields.io/npm/dm/storybook-react-intl)](https://www.npmjs.com/package/storybook-react-intl) [![license](https://img.shields.io/npm/l/storybook-react-intl)](https://github.com/stevensacks/storybook-react-intl/blob/main/LICENSE)
+
 Add react-intl support to Storybook.
 
-Required Versions:
-
-v10.x
-* storybook - `^10.0.0`
-* react-intl - `^5.24.0 || ^6.0.0 || ^7.0.0 || ^8.0.0 || ^10.0.0`
-
-v4.x
-* storybook - `^9.0.0`
-* react-intl - `^5.24.0 || ^6.0.0 || ^7.0.0`
-
-v3.1.x
-* storybook - `^8.2.0`
-* react-intl - `^5.24.0 || ^6.0.0`
-
-v3.0.x
-* storybook - `^8.0.0`
-* react-intl - `^5.24.0 || ^6.0.0`
-
 This Storybook addon assumes your project is already set up with [react-intl](https://formatjs.io/docs/react-intl/), and that it is properly configured and working.
+
+## Versions
+
+The major version of this addon matches the major version of Storybook: use 11.x with Storybook 11, 10.x with Storybook 10, and so on.
+
+Version 11.x also requires:
+
+- react-intl `^5.24.0 || ^6.0.0 || ^7.0.0 || ^8.0.0 || ^10.0.0`
 
 ## Installation
 
