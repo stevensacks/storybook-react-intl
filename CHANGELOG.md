@@ -1,3 +1,22 @@
+# v11.0.0 (Thu Dec 03 2026)
+
+#### 💥 Breaking Change
+
+- feat!: bump major version for Storybook 11 peer dependency support [#23](https://github.com/stevensacks/storybook-react-intl/pull/23) ([@stevensacks](https://github.com/stevensacks))
+
+#### 🐛 Bug Fix
+
+- chore: depend on stable Storybook 11 [#27](https://github.com/stevensacks/storybook-react-intl/pull/27) ([@stevensacks](https://github.com/stevensacks))
+- feat: export definePreviewAddon for CSF Factories [#26](https://github.com/stevensacks/storybook-react-intl/pull/26) ([@stevensacks](https://github.com/stevensacks))
+- chore: bump storybook-i18n to 11.0.0-next.2 [#25](https://github.com/stevensacks/storybook-react-intl/pull/25) ([@stevensacks](https://github.com/stevensacks))
+- chore: update to Storybook 11 beta [#24](https://github.com/stevensacks/storybook-react-intl/pull/24) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v10.2.2 (Tue Sep 15 2026)
 
 #### 🐛 Bug Fix
