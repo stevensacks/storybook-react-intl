@@ -12,7 +12,7 @@ The major version of this addon matches the major version of Storybook: use 11.x
 
 Version 11.x also requires:
 
-- react-intl `^5.24.0 || ^6.0.0 || ^7.0.0 || ^8.0.0 || ^10.0.0`
+- react-intl `^5.24.0 || ^6.0.0 || ^7.0.0 || ^8.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0`
 
 ## Installation
 
