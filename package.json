@@ -1,6 +1,6 @@
 {
     "name": "storybook-react-intl",
-    "version": "11.0.1",
+    "version": "11.1.0",
     "description": "Add react-intl support to Storybook",
     "keywords": [
         "storybook-addons",
