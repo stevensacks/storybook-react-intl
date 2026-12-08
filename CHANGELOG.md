@@ -1,3 +1,15 @@
+# v11.1.0 (Tue Dec 08 2026)
+
+#### 🚀 Enhancement
+
+- feat: support react-intl v11 and v12 [#31](https://github.com/stevensacks/storybook-react-intl/pull/31) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v11.0.1 (Thu Dec 03 2026)
 
 #### 🐛 Bug Fix
